@@ -34,7 +34,7 @@ netsh interface portproxy add v4tov4 listenport=61499 connectaddress=ubuntu1804.
 
 所以如果fbn能够支持域名解析的话，其实端口映射也不用强制做了，在host win上完全可以调试forte。（但是调试工程师的笔记本还是不能调试，不方便）
 
-2. 在wsl linux中， 开启自动配置nameserver的情况下（/etc/wsl.conf），hostname.mshome.net和hostname.local是两个特殊的ip（hostname是win 10的hostname）
+2. 在wsl linux中， 开启自动配置nameserver以及保留默认的ip和网关的情况下（/etc/wsl.conf），hostname.mshome.net和hostname.local是两个特殊的ip（hostname是win 10的hostname）
 
 分两种情形，win 10 home的情况下，hostname.mshome.net和hostname.local指向同一个地址，就是win host的wsl网卡地址，而win 10 pro的情况，hostname.mshome.net指向win 10 host 的default switch hyper V网卡，而hostname.local依旧。
 
